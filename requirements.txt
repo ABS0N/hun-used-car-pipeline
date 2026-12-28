@@ -1,0 +1,7 @@
+```text
+pandas
+playwright
+matplotlib
+seaborn
+streamlit
+plotly
