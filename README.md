@@ -22,3 +22,16 @@ End-to-end Python data pipeline for scraping, cleaning, analyzing, and visualizi
 1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
+2. **Collect raw data (requires Chrome running with remote debugging enabled on port 9222):**
+   ```bash
+   python scraper.py
+3. **Clean and transform the data:**
+   ```bash
+   python data_cleaner.py
+4. **Launch the interactive dashboard:**
+   ```bash
+   streamlit run dashboard.py
+
+Note
+
+Generated CSV datasets (raw_cars_data.csv, cleaned_cars_data.csv) and the local browser profile are excluded via .gitignore.
